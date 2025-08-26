@@ -1,0 +1,15 @@
+students = [
+    {"Name":"Harshi","Dept":"CSE","Marks":[50,90,80]},
+    {"Name":"Usha","Dept":"CSE","Marks":[67,91,82]},
+    {"Name":"Shobha","Dept":"CSM","Marks":[40,80,72]},
+    {"Name":"Meghana","Dept":"ECE","Marks":[84,56,39]},
+    {"Name":"Anand","Dept":"CSE","Marks":[60,78,68]},
+    {"Name":"Hari","Dept":"IT","Marks":[59,70,47]},
+        ]
+des=["First","Second","Third","Fourth","Fifth","Sixth"]
+for i in students:
+    total=sum(i["Marks"])
+    i["per"]=total//3
+res=sorted(students,key=lambda x:x["per"],reverse=True)
+for i in range(6):
+    print("{}.{}% stands {}".format(res[i]["Name"],res[i]["per"],des[i]))
