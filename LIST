@@ -1,0 +1,4 @@
+a=["harshi","teju","bargavi","Usha"]
+mark=[[45,67,35,89],[87,94,23,48],[90,45,78,25][56,67,95,39]]
+for i in marks:
+    print(i)
